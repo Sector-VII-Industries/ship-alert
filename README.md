@@ -20,9 +20,9 @@
 
 [🌐 Website](https://sectorviiindustries.com) &nbsp;·&nbsp; [💬 Discord](https://discord.gg/n5u4yPmVVu) &nbsp;·&nbsp; [📖 User Manual](https://github.com/Sector-VII-Industries/ship-alert/releases/latest)
 
-</div>
+<img src="assets/holoband.gif" width="100%" alt="SECTOR VII holographic barrier">
 
----
+</div>
 
 ## ⭐ The stuff that makes people download it
 
@@ -41,7 +41,11 @@
 
 ## 🛠️ Built, not bolted together
 
+<img src="assets/stamp.png" align="right" width="150" alt="Sector VII — sealed">
+
 Every ore spawn, every blueprint, every component stat is pulled from the actual game and checked by hand — so the numbers are *right*, not a guess. That obsessive accuracy runs through the entire tool. This is hundreds of hours of real work, free for the whole community — the one your org tells everyone else to download.
+
+Wikelo tracking, the crew map, the crafting tree, the component-level rock-breaker — nobody else has them. Every one carries the **Sector VII** seal because we actually built it, by hand, and stand behind it.
 
 ## ✨ Everything that's in it
 
