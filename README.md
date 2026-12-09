@@ -6,7 +6,7 @@
 
 ### Stop alt-tabbing. The whole 'verse, on one bar over the game.
 
-**Ship Alert** is the most complete companion overlay for **Star Citizen** — the market, mining, crafting, loadouts, trade routes and your whole crew, live on top of the game. **Free. Forever.**
+**Ship Alert** is the most complete companion overlay for **Star Citizen** — **sell on UEX without leaving the game**, get pinged the second your refinery run is done, know if your loadout cracks the rock before you burn fuel, and run your whole crew from one bar on top of the game. **Free. Forever.**
 
 <br>
 
@@ -24,44 +24,41 @@
 
 ---
 
-## Why Ship Alert?
+## ⭐ The stuff that makes people download it
 
-Because the game makes you keep ten browser tabs open just to play it. Prices on one site, ore maps on another, loadout math on a third, your org's plans in a Discord somewhere. **Ship Alert puts all of it on one bar, over the game, that you never have to tab out of.**
+> ### 🛒 Sell on UEX — right from the overlay
+> List your cargo, answer your buyers, and close sales on the **UEX marketplace without ever leaving the game or opening a browser.** The only overlay that lets you run the market from your cockpit.
 
-And it's not a skin over someone else's data. It's hundreds of hours of real work — every ore spawn, every blueprint, every component stat pulled from the game and checked by hand — so the numbers are *right*. This is the one your org tells everyone else to download.
+> ### 🔔 Refinery alerts that change how you play
+> Get **pinged the moment your refinery job finishes** — no more logging in just to check a timer. See every job, its time left, what your ore is worth, and which refinery pays best. Refining is dead time. This gives it back.
+
+> ### ⛏️ The rock-breaker — the game's real math, on your loadout
+> It reads the **actual in-game component stats** of every mining head and module and tells you whether *your exact loadout* cracks the rock in front of you — and the three builds that will. Stop guessing. Stop wasting rocks.
 
 <div align="center">
 <img src="assets/rockbreaker.png" width="90%" alt="The rock-breaker runs the game's real component math on your exact loadout">
-<br>
-<sub><em>The rock-breaker runs the game's <strong>real component math</strong> on your exact loadout — not a guess.</em></sub>
 </div>
 
 ## 🛠️ Built, not bolted together
 
-The **rock-breaker** reads the real stats of every mining head and module and tells you whether your *exact* loadout cracks the rock in front of you — and the three builds that will. The ore finder maps where every ore actually spawns. Crafting knows every blueprint and what material quality does to the result. That obsessive, checked-by-hand accuracy runs through the entire tool. **This is what a labor of love looks like — and it's free for the whole community.**
+Every ore spawn, every blueprint, every component stat is pulled from the actual game and checked by hand — so the numbers are *right*, not a guess. That obsessive accuracy runs through the entire tool. This is hundreds of hours of real work, free for the whole community — the one your org tells everyone else to download.
 
-## ✨ What's in it
+## ✨ Everything that's in it
 
 | | |
 |---|---|
-| 🛒 **The market, in the game** | Browse player listings, answer your messages, and **post your own listings in a few clicks — without ever opening a browser.** |
-| ⛏️ **Mining, actually solved** | The rock-breaker runs the game's real component math on your loadout, the ore finder maps every spawn, and a live scanner reads the rock off your HUD. |
-| 🧪 **Wikelo** | Every Wikelo trade, how close you are to each, and exactly where to get what's missing — worked on together with your crew. |
-| 🔨 **Crafting** | Every blueprint in the game, what each one takes, and what material quality does to the result. |
-| 🔧 **Loadouts** | Top / mid / low builds for your ship and the job, full component info on everything, swap any weapon on the fly, buy or rent any ship. |
+| 🛒 **Sell on UEX, in-game** | Post listings, answer buyers, and close sales on UEX — without opening a browser. |
+| 🔔 **Refinery done-alerts** | Get pinged the second a refinery job finishes; see every timer and which refinery pays best. |
+| ⛏️ **The rock-breaker** | The game's real component math on your loadout — does it crack the rock? Here are three builds that do. |
+| 🔎 **Ore finder & scanner** | Where every ore actually spawns, and a live scanner that reads the rock straight off your HUD. |
+| 💰 **Live prices & routes** | Community-powered commodity prices across the 'verse and where each one sells best. |
+| 🧪 **Wikelo** | Every Wikelo trade, how close you are, and exactly where to get what's missing — with your crew. |
+| 🔨 **Crafting** | Every blueprint in the game, what each takes, and what material quality does to the result. |
+| 🔧 **Loadouts** | Top / mid / low builds for your ship and the job, full component info, and where to buy or rent any ship. |
 | 👥 **Crew tools** | Your whole crew on a live map, a crew feed, and one-button SOS straight to your Discord. |
-| 🎙️ **Ship Talk** | Hands-free: hold a button, ask a price out loud, and a card answers. |
-| 💰 **Prices & routes** | Live commodity prices across the 'verse and where each one sells best — your community's own data. |
+| 🎙️ **Ship Talk** | Hands-free — hold a button, ask a price out loud, and a card answers. |
 | 🔄 **Always current** | Install once; it updates itself. You'll never download it twice. |
 | 🏴‍☠️ **Pirate kit** *(optional)* | For crews who run that side of the game. |
-
-## 👤 Whoever you are, there's a tab for you
-
-- 🚚 **Haulers & traders** — contracts, a run planner, where every commodity sells best, and the market right in the game.
-- ⛏️ **Miners** — ore finder, the rock-breaker, and a live scanner.
-- 🔨 **Crafters** — blueprints, Wikelo, and material quality that actually matters.
-- 👥 **Crews & orgs** — shared boards, a live crew map, and one-button SOS.
-- 🧑‍🚀 **Solo pilots** — loadouts, prices, and voice, all on one bar.
 
 ## 📡 Powered by the people who run it
 
