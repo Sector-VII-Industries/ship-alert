@@ -27,10 +27,10 @@
 ## ⭐ The stuff that makes people download it
 
 > ### 🛒 Sell on UEX — right from the overlay
-> List your cargo, answer your buyers, and close sales on the **UEX marketplace without ever leaving the game or opening a browser.** The only overlay that lets you run the market from your cockpit.
+> List your cargo, answer your buyers, and close sales on the **UEX marketplace without ever leaving the game or opening a browser.** Every other tool just *shows* you UEX prices — **Ship Alert is the only overlay that lets you actually list and sell on UEX from your cockpit.**
 
 > ### 🔔 Refinery alerts that change how you play
-> Get **pinged the moment your refinery job finishes** — no more logging in just to check a timer. See every job, its time left, what your ore is worth, and which refinery pays best. Refining is dead time. This gives it back.
+> Get **pinged the moment your refinery job finishes** — no more logging in just to check a timer. See every job, its time left, what your ore is worth, **which refinery pays best, and exactly where to go collect it.** Refining is dead time. This gives it back.
 
 > ### ⛏️ The rock-breaker — the game's real math, on your loadout
 > It reads the **actual in-game component stats** of every mining head and module and tells you whether *your exact loadout* cracks the rock in front of you — and the three builds that will. Stop guessing. Stop wasting rocks.
