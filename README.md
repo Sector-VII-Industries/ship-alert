@@ -27,10 +27,13 @@
 ## ⭐ The stuff that makes people download it
 
 > ### 🛒 Sell on UEX — right from the overlay
-> List your cargo, answer your buyers, and close sales on the **UEX marketplace without ever leaving the game or opening a browser.** Every other tool just *shows* you UEX prices — **Ship Alert is the only overlay that lets you actually list and sell on UEX from your cockpit.**
+> Most tools just *show* you UEX prices. Ship Alert lets you **list your cargo, answer buyers, and close the sale on the UEX marketplace — from your cockpit, without ever opening a browser.** The whole market, run from one bar over the game.
 
 > ### 🔔 Refinery alerts that change how you play
 > Get **pinged the moment your refinery job finishes** — no more logging in just to check a timer. See every job, its time left, what your ore is worth, **which refinery pays best, and exactly where to go collect it.** Refining is dead time. This gives it back.
+
+> ### 🧪 Wikelo, finally handled
+> Every Wikelo trade, how close you are to each one, and exactly where to pick up what you're still missing — shared live across your whole crew. The grind everyone dreads, laid out on one screen.
 
 > ### ⛏️ The rock-breaker — the game's real math, on your loadout
 > It reads the **actual in-game component stats** of every mining head and module and tells you whether *your exact loadout* cracks the rock in front of you — and the three builds that will. Stop guessing. Stop wasting rocks.
@@ -45,19 +48,22 @@
 
 Every ore spawn, every blueprint, every component stat is pulled from the actual game and checked by hand — so the numbers are *right*, not a guess. That obsessive accuracy runs through the entire tool. This is hundreds of hours of real work, free for the whole community — the one your org tells everyone else to download.
 
-Wikelo tracking, the crew map, the crafting tree, the component-level rock-breaker — nobody else has them. Every one carries the **Sector VII** seal because we actually built it, by hand, and stand behind it.
+In-game UEX selling, Wikelo tracking, the crew map, the component-level rock-breaker — the whole loop, mine to refine to craft to haul to trade to hunt, in one free overlay. Every piece carries the **Sector VII** seal because we actually built it, by hand, and stand behind it.
 
 ## ✨ Everything that's in it
 
 | | |
 |---|---|
 | 🛒 **Sell on UEX, in-game** | Post listings, answer buyers, and close sales on UEX — without opening a browser. |
-| 🔔 **Refinery done-alerts** | Get pinged the second a refinery job finishes; see every timer and which refinery pays best. |
-| ⛏️ **The rock-breaker** | The game's real component math on your loadout — does it crack the rock? Here are three builds that do. |
+| 🔔 **Refinery done-alerts** | Pinged the second a job finishes; every timer, what your ore's worth, which refinery pays best, and where to collect it. |
+| ⛏️ **The rock-breaker** | The game's real component math on your loadout — does it crack the rock? Plus the three builds that do. |
 | 🔎 **Ore finder & scanner** | Where every ore actually spawns, and a live scanner that reads the rock straight off your HUD. |
+| 📦 **Hauling & cargo** | Fill the bay with the best load, plan multi-stop runs, and know what to drop where. |
 | 💰 **Live prices & routes** | Community-powered commodity prices across the 'verse and where each one sells best. |
 | 🧪 **Wikelo** | Every Wikelo trade, how close you are, and exactly where to get what's missing — with your crew. |
 | 🔨 **Crafting** | Every blueprint in the game, what each takes, and what material quality does to the result. |
+| 📥 **Inventory** | Everything you own, tracked across every station — so you never rebuy what you already have. |
+| 🎯 **Bounty Guild** | Warrants worth taking, target intel, NPC and player cards, your hit tracker, and the crew leaderboard. |
 | 🔧 **Loadouts** | Top / mid / low builds for your ship and the job, full component info, and where to buy or rent any ship. |
 | 👥 **Crew tools** | Your whole crew on a live map, a crew feed, and one-button SOS straight to your Discord. |
 | 🎙️ **Ship Talk** | Hands-free — hold a button, ask a price out loud, and a card answers. |
