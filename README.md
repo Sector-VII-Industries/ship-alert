@@ -16,36 +16,42 @@
 
 ---
 
-**Ship Alert** is a free, crew-built companion overlay for **Star Citizen** — one bar over the game with a tab for whatever you're doing. Mining, trading, hauling, refining, crafting, ship loadouts, keeping your crew coordinated: it reads your game log and HUD and puts the numbers you need right on screen, so you spend less time alt-tabbing to spreadsheets and more time flying. Built by the crew at **Sector VII**, for the crew.
+**Ship Alert** is a free, crew-built companion overlay for **Star Citizen** — and it is *not* just another price ticker. It's one bar over the game that replaces the five sites and spreadsheets you'd normally alt-tab to: **list and manage your market sales without ever leaving the game**, see which ship loadout actually cracks the rock you're staring at, track your Wikelo trades, plan crafting blueprints down to the material quality, and keep your whole crew on one map. Thousands of hours went into getting the details right — because the details are the whole point. Built by the crew at **Sector VII**, for the crew.
 
 > ⚠️ Fan-made tool — not affiliated with, endorsed by, or associated with Cloud Imperium Games. Ship Alert only reads your game log and screen. It never touches game files or memory.
 
 <div align="center">
-<img src="assets/trade.png" width="88%" alt="Live market and commodity prices">
+<img src="assets/rockbreaker.png" width="88%" alt="Rock-breaker — does your loadout crack this rock?">
 </div>
 
-## 📡 Powered by the community
+## 🛠️ Built, not bolted together
 
-Ship Alert gets sharper the more people run it. While you play, it quietly reads the in-game terminals you're already standing at and pools that with everyone else's data — so prices, stock and availability stay **live and accurate with zero extra effort** on your part beyond the one-time setup. Market data is seeded from [**UEX**](https://uexcorp.space) and only gets more precise from there, powered by real player activity. The bigger the crew running it, the better the numbers get — for everyone.
+Every ore spawn, every blueprint, every component stat and mining-head number is pulled from the actual game and checked by hand — so the **rock-breaker's math is the game's math**, not a guess. It reads the real stats of every mining head and module and tells you whether your *exact* loadout cracks the rock in front of you, and the three builds that will. That same care runs through all of it: Wikelo, crafting, loadouts, the lot. This is what months of real work for the community looks like — and it's free.
 
-## ✨ What it does
+## ✨ What's in it
 
-- ⛏️ **Mining** — ore finder, rock-breaker optimizer, and a live scanner that reads the ore off your HUD
-- 💰 **Trade & hauling** — community-powered commodity and market prices across the 'verse for cargo runs and market plays
-- 🔧 **Loadouts** — full ship loadout reference, with components and where to buy them
-- 🛠️ **Refining & crafting** — plan refinery jobs and fabrication builds
-- 👥 **Crew tools** — keep your org coordinated on shared boards
-- 🎙️ **Ship Talk** — hands-free voice control; ask it something and it answers out loud
+- 🛒 **The market, in the game** — browse player listings, answer your messages, and **post your own listings in a few clicks — without ever opening a browser**
+- ⛏️ **Mining, actually solved** — the **rock-breaker** runs the game's real component math on your loadout, the ore finder maps where every ore spawns, and a live scanner reads the rock straight off your HUD
+- 🧪 **Wikelo** — every Wikelo trade, how close you are to each, and exactly where to get what's missing — worked on together with your crew
+- 🔨 **Crafting** — every blueprint in the game, what each one takes, and what material quality does to the result
+- 🔧 **Loadouts** — top / mid / low builds for your ship and the job, full component info on everything, swap any weapon on the fly, and where to buy or rent any ship
+- 👥 **Crew tools** — your whole crew on a live map, a crew feed, and one-button SOS straight to your Discord
+- 🎙️ **Ship Talk** — hands-free: hold a button, ask a price out loud, and a card answers
+- 💰 **Prices & market** — live commodity prices across the 'verse, your community's own data
 - 🔄 **Auto-updating** — install once; it keeps itself current
-- 🏴‍☠️ **Pirate kit** *(optional)* — for crews who run that side of the game: ship-arrival callouts, hit tracker, the Bounty Guild board and leaderboards
+- 🏴‍☠️ **Pirate kit** *(optional)* — for crews who run that side of the game
+
+## 📡 Powered by the people who run it
+
+Ship Alert gets sharper the more people use it. While you play, it quietly reads the in-game terminals you're already standing at and pools that with everyone else's — so prices, stock and listings stay **live and accurate with zero extra effort** beyond the one-time setup. The bigger the crew running it, the better the data gets, for everyone. *(Initial price data comes from UEX, used with their permission; from there it's the community's own live data.)*
 
 ## 📸 Screenshots
 
-| Ore finder | Loadouts |
+| Rock-breaker | Ore finder |
 |:---:|:---:|
-| <img src="assets/orefinder.png" width="440"> | <img src="assets/loadout.png" width="440"> |
-| **Hit tracker** *(pirate kit)* | **Leaderboards** *(pirate kit)* |
-| <img src="assets/hittracker.png" width="440"> | <img src="assets/leaderboard.png" width="440"> |
+| <img src="assets/rockbreaker.png" width="440"> | <img src="assets/orefinder.png" width="440"> |
+| **Mining scanner** | **Ship Talk (voice)** |
+| <img src="assets/scanner.png" width="440"> | <img src="assets/shiptalk.png" width="440"> |
 
 ## ⬇️ Download & Install
 
@@ -65,5 +71,5 @@ Ship Alert gets sharper the more people run it. While you play, it quietly reads
 ---
 
 <div align="center">
-<sub>Built by the crew at <strong>Sector VII</strong> · Fan-made, not affiliated with Cloud Imperium Games.<br>Star Citizen® is a registered trademark of Cloud Imperium Rights LLC.<br>Market data seeded from UEX.</sub>
+<sub>Built by the crew at <strong>Sector VII</strong> · Fan-made, not affiliated with Cloud Imperium Games.<br>Star Citizen® is a registered trademark of Cloud Imperium Rights LLC.</sub>
 </div>
