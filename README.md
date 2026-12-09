@@ -16,41 +16,36 @@
 
 ---
 
-**Ship Alert** is a free, crew-built companion overlay for **Star Citizen**. It reads your game log and HUD and calls out what's happening around you — ships arriving and leaving, who's a real player versus an NPC, the best places to mine, live market prices, your loadout, and a lot more. Built by the crew at **Sector VII**, for the crew.
+**Ship Alert** is a free, crew-built companion overlay for **Star Citizen** — one bar over the game with a tab for whatever you're doing. Mining, trading, hauling, refining, crafting, ship loadouts, keeping your crew coordinated: it reads your game log and HUD and puts the numbers you need right on screen, so you spend less time alt-tabbing to spreadsheets and more time flying. Built by the crew at **Sector VII**, for the crew.
 
 > ⚠️ Fan-made tool — not affiliated with, endorsed by, or associated with Cloud Imperium Games. Ship Alert only reads your game log and screen. It never touches game files or memory.
 
 <div align="center">
-<img src="assets/shipalert.png" width="78%" alt="Ship Alert main panel">
+<img src="assets/trade.png" width="88%" alt="Live market and commodity prices">
 </div>
+
+## 📡 Powered by the community
+
+Ship Alert gets sharper the more people run it. While you play, it quietly reads the in-game terminals you're already standing at and pools that with everyone else's data — so prices, stock and availability stay **live and accurate with zero extra effort** on your part beyond the one-time setup. Market data is seeded from [**UEX**](https://uexcorp.space) and only gets more precise from there, powered by real player activity. The bigger the crew running it, the better the numbers get — for everyone.
 
 ## ✨ What it does
 
-- 🏴‍☠️ **Piracy** — hit tracker, the Bounty Guild board, hit leaderboards, and medals
 - ⛏️ **Mining** — ore finder, rock-breaker optimizer, and a live scanner that reads the ore off your HUD
-- 💰 **Trading** — up-to-the-minute commodity and market prices across the 'verse
-- 🎯 **Ship alerts** — spoken callouts the moment a ship arrives or leaves near you
-- 🪪 **Players & NPCs** — MFD name scanner, player claim cards, and verified NPC lookups
+- 💰 **Trade & hauling** — community-powered commodity and market prices across the 'verse for cargo runs and market plays
 - 🔧 **Loadouts** — full ship loadout reference, with components and where to buy them
+- 🛠️ **Refining & crafting** — plan refinery jobs and fabrication builds
+- 👥 **Crew tools** — keep your org coordinated on shared boards
 - 🎙️ **Ship Talk** — hands-free voice control; ask it something and it answers out loud
 - 🔄 **Auto-updating** — install once; it keeps itself current
+- 🏴‍☠️ **Pirate kit** *(optional)* — for crews who run that side of the game: ship-arrival callouts, hit tracker, the Bounty Guild board and leaderboards
 
 ## 📸 Screenshots
 
-| Hit tracker | Leaderboard |
+| Ore finder | Loadouts |
 |:---:|:---:|
-| <img src="assets/hittracker.png" width="420"> | <img src="assets/leaderboard.png" width="420"> |
-| **Ore finder** | **Market prices** |
-| <img src="assets/orefinder.png" width="420"> | <img src="assets/trade.png" width="420"> |
-| **Loadouts** | **Player info · MFD scanner** |
-| <img src="assets/loadout.png" width="420"> | <img src="assets/playerinfo.png" width="420"> |
-
-<div align="center">
-<br>
-<img src="assets/npc-card.png" width="48%" alt="Verified NPC card">
-<br>
-<sub><em>Real player or NPC? Ship Alert tells you.</em></sub>
-</div>
+| <img src="assets/orefinder.png" width="440"> | <img src="assets/loadout.png" width="440"> |
+| **Hit tracker** *(pirate kit)* | **Leaderboards** *(pirate kit)* |
+| <img src="assets/hittracker.png" width="440"> | <img src="assets/leaderboard.png" width="440"> |
 
 ## ⬇️ Download & Install
 
@@ -70,5 +65,5 @@
 ---
 
 <div align="center">
-<sub>Built by the crew at <strong>Sector VII</strong> · Fan-made, not affiliated with Cloud Imperium Games.<br>Star Citizen® is a registered trademark of Cloud Imperium Rights LLC.</sub>
+<sub>Built by the crew at <strong>Sector VII</strong> · Fan-made, not affiliated with Cloud Imperium Games.<br>Star Citizen® is a registered trademark of Cloud Imperium Rights LLC.<br>Market data seeded from UEX.</sub>
 </div>
