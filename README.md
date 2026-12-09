@@ -10,7 +10,7 @@
 [![Price](https://img.shields.io/badge/price-free-24262d?style=for-the-badge)](#)
 [![Discord](https://img.shields.io/badge/Discord-join%20the%20crew-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/n5u4yPmVVu)
 
-### [⬇️ Download the latest build](https://github.com/Sector-VII-Industries/ship-alert/releases/latest)  ·  [🌐 Website](https://ship-alert.pages.dev)  ·  [💬 Discord](https://discord.gg/n5u4yPmVVu)
+### [⬇️ Download the latest build](https://github.com/Sector-VII-Industries/ship-alert/releases/latest)  ·  [🌐 Website](https://sectorviiindustries.com)  ·  [💬 Discord](https://discord.gg/n5u4yPmVVu)
 
 </div>
 
@@ -64,7 +64,7 @@
 ## 💬 Community
 
 - **Discord** — [discord.gg/n5u4yPmVVu](https://discord.gg/n5u4yPmVVu) · downloads, support, bug reports, and feature ideas
-- **Website** — [ship-alert.pages.dev](https://ship-alert.pages.dev)
+- **Website** — [sectorviiindustries.com](https://sectorviiindustries.com)
 - Found a bug or want a feature? Drop it in Discord, or use **Options → Tools → Help the team** right inside Ship Alert.
 
 ---
