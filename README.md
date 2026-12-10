@@ -89,14 +89,15 @@ Ship Alert gets sharper the more people use it. While you play, it quietly reads
 - **Free forever.** No paid features, no paywalls. The coffee button is an optional tip and unlocks nothing.
 - **Your data stays on your PC.** Inventory and settings never leave your machine; keys are encrypted to your Windows account.
 - **Reads, never plays.** Ship Alert reads your game log and your screen. It never reads or writes game memory and never flies, aims, clicks or trades for you. Two things it does do, both for the game's own `r_DisplayInfo` readout: one button types that single console command when you press it, and the server-stats option adds that one line to your `user.cfg` (with a backup).
-- **Checked by Microsoft.** Windows Security briefly flagged Ship Alert 1.0.38 in December 2026. Microsoft reviewed the file on Dec 9, 2026, found it does not meet their criteria for malware or unwanted software, and removed the detection. Ship Alert isn't code-signed yet, so Windows still shows the "unrecognized app" notice on first run.
+- **Code-signed.** From 1.0.39 on, `ShipAlert.exe` is code-signed with a certificate issued by Microsoft after an identity check of the publisher (Microsoft ID Verified). The signature breaks if anyone changes the file. See it yourself: right-click `ShipAlert.exe` → Properties → Digital Signatures.
+- **Checked by Microsoft.** Windows Security briefly flagged Ship Alert 1.0.38 in December 2026. Microsoft reviewed the file on Dec 9, 2026, found it does not meet their criteria for malware or unwanted software, and removed the detection.
 - **Fan-made.** Not affiliated with, endorsed by, or associated with Cloud Imperium Games.
 
 ## ⬇️ Get it running in 2 minutes
 
 1. **[Download Ship Alert](https://github.com/Sector-VII-Industries/ship-alert/releases/latest)** — one file, Windows.
 2. Unzip it anywhere and run **Ship Alert**.
-3. First launch, Windows may show an *"unrecognized app"* notice (normal for a small project that isn't code-signed yet) — click **More info → Run anyway**.
+3. Ship Alert is code-signed, so Windows shows who published it. On first launch Windows may still show its *"unrecognized app"* notice while the new signature is young — click **More info → Run anyway**.
 4. Done. It updates itself from here on.
 
 📖 New here? The full **[User Manual (PDF)](https://github.com/Sector-VII-Industries/ship-alert/releases/latest)** walks through every feature, and the crew in [Discord](https://discord.gg/n5u4yPmVVu) will get you set up.
