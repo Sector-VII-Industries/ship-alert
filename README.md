@@ -97,7 +97,7 @@ Ship Alert gets sharper the more people use it. While you play, it quietly reads
 
 1. **[Download Ship Alert](https://github.com/Sector-VII-Industries/ship-alert/releases/latest)** — one file, Windows.
 2. Unzip it anywhere and run **Ship Alert**.
-3. Ship Alert is code-signed, so Windows shows who published it. On first launch Windows may still show its *"unrecognized app"* notice while the new signature is young — click **More info → Run anyway**.
+3. Ship Alert is code-signed, so Windows shows who published it.
 4. Done. It updates itself from here on.
 
 📖 New here? The full **[User Manual (PDF)](https://github.com/Sector-VII-Industries/ship-alert/releases/latest)** walks through every feature, and the crew in [Discord](https://discord.gg/n5u4yPmVVu) will get you set up.
