@@ -14,7 +14,7 @@ A free overlay for Star Citizen by Sector VII. It puts a bar across the top of y
 [![Downloads](https://img.shields.io/github/downloads/Sector-VII-Industries/ship-alert/total?style=for-the-badge&label=downloads&color=e23b3b)](https://github.com/Sector-VII-Industries/ship-alert/releases)
 [![Discord](https://img.shields.io/badge/Discord-Sector%20VII-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/n5u4yPmVVu)
 
-### [Download Ship Alert](https://github.com/Sector-VII-Industries/ship-alert/releases/latest)
+### [Download Ship Alert](https://github.com/Sector-VII-Industries/ship-alert/releases/latest/download/Ship.Alert.Setup.exe)
 
 [Website](https://sectorviiindustries.com) · [Discord](https://discord.gg/n5u4yPmVVu) · [User manual](https://github.com/Sector-VII-Industries/ship-alert/releases/latest)
 
@@ -66,9 +66,9 @@ Starting prices come from UEX, used with their permission. While you play, Ship 
 
 ## Install
 
-1. [Download Ship Alert](https://github.com/Sector-VII-Industries/ship-alert/releases/latest).
-2. Unzip it anywhere and run **Ship Alert**.
-3. Enter your RSI handle. The setup walks you through the rest.
+1. [Download Ship Alert Setup.exe](https://github.com/Sector-VII-Industries/ship-alert/releases/latest/download/Ship.Alert.Setup.exe). It is code-signed (Microsoft ID Verified).
+2. Open it. It installs Ship Alert and starts it. No unzip, no admin rights.
+3. Enter your RSI handle and press Start. The bar comes up with a short Read me.
 
 Runs on Windows 10 and 11, where it has been tested.
 
