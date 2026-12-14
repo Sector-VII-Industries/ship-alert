@@ -54,7 +54,7 @@ It updates itself, so you only download it once.
 
 ## Prices
 
-Starting prices come from UEX, used with their permission. While you play, Ship Alert reads the in-game terminals you're standing at and shares those prices with everyone else using it, so the numbers stay current.
+Starting prices come from UEX. While you play, Ship Alert reads the in-game terminals you're standing at and shares those prices with everyone else using it, so the numbers stay current.
 
 ## Safety and fair play
 
